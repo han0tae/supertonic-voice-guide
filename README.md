@@ -13,6 +13,7 @@ Supertonic 3에서 커스텀 목소리를 만들고 사용하는 방법을 정�
 |---|---|---|
 | Voice Builder JSON이 이미 있음 | JSON을 Supertonic에 바로 연동 | [연동 가이드](docs/integration.md) |
 | 내 목소리를 복제하고 싶음 | 녹음에서 스타일 임베딩 추출 | [목소리 복제](docs/clone-voice.md) |
+| GPU가 없는데 복제하고 싶음 | Google Colab T4 GPU로 학습 | [Colab 가이드](docs/colab.md) |
 | 새로운 캐릭터 목소리가 필요함 | 프리셋을 섞어 새 JSON 제작 | [새 목소리 만들기](docs/create-new-voice.md) |
 | Voice Builder가 어떻게 동작했는지 궁금함 | 종료 전 방식과 JSON 구조 | [Voice Builder 정리](docs/voice-builder.md) |
 

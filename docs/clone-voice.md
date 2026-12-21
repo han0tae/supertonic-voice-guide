@@ -76,6 +76,11 @@ recordings/take_03.wav|alice
 
 ## 3. GPU가 없을 때
 
+### Google Colab으로 학습하기
+
+무료 Colab의 T4 GPU(16GB)로 위 복제 도구를 그대로 돌릴 수 있습니다.
+준비된 노트북과 주의사항은 [colab.md](colab.md)를 보세요.
+
 ### SuperClonica에 제작 맡기기
 
 비공식 서비스입니다. 5~10초의 깨끗한 녹음과 정확한 대본을 등록하고

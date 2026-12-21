@@ -1,0 +1,5 @@
+# Voice Builder JSON is a voice profile — never commit it.
+voices/*.json
+output.wav
+.venv/
+__pycache__/
